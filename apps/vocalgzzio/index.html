@@ -1,47 +1,116 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VocalGzzio 6.0.0 — PS・Switchコントローラー歌唱操作＆鮮彩新UI 歌枠・「歌ってみた」スイート</title><meta name="description" content="家のPS・Switch・Xboxコントローラーで歌いながらワウや刻みディレイを生演奏！漆黒×鮮彩『Vivid Obsidian』新UI＆異形状『△○×◇』直感ノブ、GPU負荷0%『日本の四季4選』アート、サフサフ音根治＆原音漏れゼロピッチ補正を搭載したWindows・Mac対応ボーカルスイート。【BF特価 1,780円／0円体験版あり】"><meta property="og:type" content="website"><meta property="og:title" content="VocalGzzio v6.0.0｜コントローラー歌唱操作＆鮮彩新UI（BF特価 1,780円／0円体験版）"><meta property="og:description" content="家のPS・Switch・Xboxコントローラーで歌にワウや刻みディレイを生演奏！漆黒×鮮彩Vivid新UI・日本の四季4選・極上抜け感DSP刷新（Windows &amp; Mac同時公開）"><meta property="og:url" content="https://gzzio1989.github.io/apps/vocalgzzio/"><meta property="og:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.0.0.png?v=vivid2"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.0.0.png?v=vivid2"><link rel="stylesheet" href="style.css"></head><body><header><nav><strong>VocalGzzio 6.0.0</strong><a href="../../">トップへ戻る</a><a href="manual.html">使い方・OBS連携・対応機種</a><a href="updates-6.0.0.md">6.0.0の変更点</a><a href="updates-5.9.0.md">5.9詳細</a><a href="updates-5.5.0.md">5.5詳細</a><a href="https://gzzio.booth.pm/items/8764003">製品・体験版(BF特価)</a><a href="https://note.com/gzzio">開発note</a><a href="en.html">English</a></nav></header><main>
-<aside class="note" aria-label="配布状況" style="border-left-color:#ff6b35;"><strong>🔥【BLACK FRIDAY SALE 開催中（11/30 23:59まで）】VocalGzzio v6.0.0（Windows ＆ Mac Universal 同時公開！）</strong><br>通常価格 2,500円 ➔ <strong>ブラックフライデー特別価格 1,780円（28% OFF・税込買い切り・Windows版＆Mac版同梱／購入済みの方は購入履歴から0円無償アップデート可）</strong>！<br>最新の <strong>v6.0.0</strong> では、家にある <strong>PS / Switch / Xbox ワイヤレスコントローラーで歌いながらエフェクトを生演奏できる新エンジン</strong>（R2押し込みボーカルワウ・十字→『リライト』風刻みディレイ・十字↑押している間だけ幻想アンビエント・左スティック＋L3質感ロック・右スティック4方向プリセット即切替・START/SELECT長押し自動セットアップ）、漆黒×鮮彩「<strong>Vivid Obsidian 新UI ＆ 役割別5形状『△○×◇』ハードウェアノブ</strong>」、GPU負荷0%の一枚絵「<strong>日本の四季4選アート</strong>」、そしてピッチ補正時の原音漏れゼロ遮断＆サフサフ劣化修復DSPを搭載しました。<a href="https://gzzio.booth.pm/items/8764003">BOOTHで無料体験版（0円）・製品版（BF特価 1,780円）を見る</a>。</aside>
-
-<p class="eyebrow">VocalGzzio 6.0.0 · Windows + Mac Universal · VST3 / AU / Standalone · PS / Switch / Xbox Controller</p><h1>歌いながらマウスを握る不便さに、さようなら。<br>手元のコントローラーと鮮彩UIで、歌枠も「歌ってみた」も思いのままに。</h1><p class="lead">防音室も複雑なDAWルーティングもいりません。OBS歌枠配信、手元のゲームコントローラーでのリアルタイム歌唱表現（ワウ・刻みディレイ・瞬間ミュート）、ブラウザカラオケ取込、完パケ録音とSNS用動画（.mp4）保存まで、Windows・Mac両対応の1本に凝縮しました。</p>
-
-<aside class="note" id="creatorStoryNote" style="border-left-color:#6fa87a;">
-  <strong>つくったきっかけと開発メモ（なぜコントローラー操作と異形状ノブを作ったのか）</strong><br>
-  歌っている最中に「サビだけ響きを広げたい」「語尾だけアンビエントに飛ばしたい」「咳が出そうだから0秒でミュートしたい」と思っても、デスクのマウスを探して小さな丸いつまみをドラッグするのは本当に不便でした。さらに「つまみが全部同じ丸形でワクワクしない」という悔しさから、<strong>色と形（△八角形・×ブレード・○寒暖ローレット・◇空間リング・音量ウェッジ）だけで直感操作できる Vivid 新画面</strong>と、<strong>家の PS / Switch / Xbox コントローラーを繋ぐだけで歌のエフェクトを生演奏できる機能</strong>を Windows・Mac 同時に実装しました。まずは0円の無料体験版でお試しください。
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VocalGzzio 6.1.0 — 名盤MIX 5選1クリック再現＆コントローラー歌唱操作 歌枠・「歌ってみた」スイート</title>
+<meta name="description" content="歌ってみた・弾き語りの名盤ボーカルMIX 5選（疾走ロック・近接弾き語り・透明バラード・優しさ歌枠・夏空＋3度ハモリ）を1クリック再現。曲キー直結ピル、24本リアルタイム入力波形、PS・Switch・Xboxコントローラー生演奏を搭載したWindows・Mac対応ボーカルスイート。【製品版 2,500円／無料体験版 0円】">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VocalGzzio v6.1.0｜名盤MIX 5選1クリック再現＆コントローラー歌唱操作（Win/Mac対応・0円体験版）">
+<meta property="og:description" content="疾走ロック・近接弾き語り・透明バラード・優しさ歌枠・夏空3度ハモリの名盤MIX 5選をメイン画面2段目に新搭載。曲キー直結ピル＆24本入力波形で迷わず歌える実機スタジオ新UI。">
+<meta property="og:url" content="https://gzzio1989.github.io/apps/vocalgzzio/">
+<meta property="og:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.1.0.png?v=v610">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.1.0.png?v=v610">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><strong>VocalGzzio 6.1.0</strong><a href="../../">トップへ戻る</a><a href="manual.html">使い方・OBS連携・対応機種</a><a href="updates-6.1.0.md">6.1.0の変更点</a><a href="updates-6.0.0.md">6.0詳細</a><a href="updates-5.9.0.md">5.9詳細</a><a href="https://gzzio.booth.pm/items/8764003">製品版・無料体験版</a><a href="https://note.com/gzzio">開発note</a><a href="en.html">English</a></nav></header>
+<main>
+<aside class="note" aria-label="配布状況" style="border-left-color:#f97316;">
+  <strong>最新アップデート VocalGzzio v6.1.0 公開（Windows 10/11 ＆ Mac Universal 同時公開）</strong><br>
+  製品版 <strong>2,500円（税込買い切り・Windows版＆Mac版同梱／購入済みの方は購入履歴から0円無償アップデート可）</strong> ／ 無料体験版 <strong>0円</strong><br>
+  <strong>v6.1.0</strong> では、歌ってみた・弾き語りの名演ボーカル音響を分析した <strong>「リファレンス名盤MIX 5選（MIX 01〜05）」</strong> をメイン画面2段目の1クリック切替バーおよび全プリセットパレット（計83種）に専用収録しました。さらにメイン画面上で <strong>曲キー直結選択・24本リアルタイム音声入力波形・25px大型数値・dB実測目盛り（0/-6/-12/-24 dB）・音割れシェイク警告・物理スライドトグル＆トースト通知</strong> が完結するよう実用性と操作反応を一新しています。
 </aside>
 
-<div class="actions"><a class="button" href="https://gzzio.booth.pm/items/8764003">🔥 BF特価 1,780円・無料体験版（BOOTH）</a><a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.0.0/VocalGzzio_v6.0.0_Windows_Trial.zip">⬇ Windows無料体験版 (v6.0.0)</a><a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.0.0/VocalGzzio_v6.0.0_Mac_Trial.zip">⬇ Mac無料体験版 (v6.0.0)</a><a class="button secondary" href="#demoVideo">▶ v6.0.0 実演聴き比べ動画を見る</a><a class="button secondary" href="guide-cluster-vrchat.html">cluster・VRChat音消え解決ガイド</a><a class="button secondary" href="guide-utawaku-obs.html">OBS歌枠・伴奏キー変更ガイド</a></div>
-<div id="demoVideo" style="margin:1.5rem 0;"><video controls preload="metadata" poster="assets/vivid-overview-v6.0.0.png" style="width:100%;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,0.35);background:#07090e;"><source src="demo-v6.0.0.mp4" type="video/mp4">お使いのブラウザは動画再生に対応していません。</video><p style="font-size:0.9rem;opacity:0.85;margin-top:0.5rem;">▲ VocalGzzio v6.0.0 実演デモ動画（Before原音 ➔ After極上抜け感＆ハモリ聴き比べ ／ Vivid新UI ／ PS・Switch・Xboxコントローラー操作 ／ 日本の四季4選）</p></div>
-<img src="assets/vivid-overview-v6.0.0.png" width="1582" height="892" alt="VocalGzzio v6.0.0 Vivid Obsidian 総合画面">
-<img src="assets/vivid-detail-v6.0.0.png" width="1582" height="892" alt="VocalGzzio v6.0.0 Vivid 詳細画面">
-<img src="assets/four-seasons-v6.0.0.png" width="1600" height="1000" alt="VocalGzzio v6.0.0 日本の四季4選（GPU負荷0%プリロード静止画アート）">
+<h1>名盤MIX 5選を1クリック再現。<br>歌いながら手元で操る、歌枠・「歌ってみた」実機スタジオ。</h1>
+<p class="lead">防音室も複雑なDAWルーティングも不要です。メイン画面を開くだけで「プリセット選択 ➔ 曲キー設定 ➔ マイク入力確認 ➔ 手元のコントローラー生演奏（ワウ・刻みディレイ・瞬間ミュート）」まで迷わず完結。OBS歌枠配信、ブラウザカラオケ取込、完パケ録音、SNS用動画（.mp4）保存まで、Windows・Mac両対応の1本に凝縮しました。</p>
+
+<aside class="note" id="creatorStoryNote" style="border-left-color:#38bdf8;">
+  <strong>v6.1.0 設計メモ — 「見た目の派手さ」ではなく「歌う瞬間に迷わない便利さ」へ</strong><br>
+  歌う直前に一番触りたいのは「どんなMIXにするか」「原曲のキーは何か」「今のマイク音量は割れていないか」の3つです。v6.1.0では詳細画面へ潜る手間をなくし、メイン画面2段目に <strong>全83種プリセット・名盤MIX 5選・曲キー・リアルタイム入力波形</strong> を直結配置しました。さらに無意味な紫青グラデーションやぼやけた発光を排し、スタジオ実機のようなマット黒曜面と25px大型数値・実測dB目盛り・手触りのある操作反応へ磨き上げています。
+</aside>
+
+<div class="actions">
+  <a class="button" href="https://gzzio.booth.pm/items/8764003">製品版 2,500円・無料体験版 0円（BOOTH）</a>
+  <a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.1.0/VocalGzzio_v6.1.0_Windows_Trial.zip">Windows 無料体験版 ZIP (v6.1.0)</a>
+  <a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.1.0/VocalGzzio_v6.1.0_Mac_Trial.zip">Mac 無料体験版 ZIP (v6.1.0)</a>
+  <a class="button secondary" href="#refMixSection">名盤MIX 5選のレシピを見る</a>
+  <a class="button secondary" href="#demoVideo">実演聴き比べ動画を見る</a>
+  <a class="button secondary" href="guide-utawaku-obs.html">OBS歌枠・伴奏キー変更ガイド</a>
+</div>
+
+<img src="assets/vivid-overview-v6.1.0.png" width="1582" height="892" alt="VocalGzzio v6.1.0 スタジオ黒 総合画面（名盤MIX 5選・曲キー・24本リアルタイム入力波形・コントローラーデッキ）">
+
+<h2 id="refMixSection">v6.1.0 新搭載「歌ってみた・弾き語り リファレンス名盤MIX 5選」（全83種プリセット収録）</h2>
+<p>メイン画面2段目の <code>01 疾走ロック</code> 〜 <code>05 夏空＋ハモリ</code> ピル、または左上の <code>全プリセット (83) ▼</code> パレット先頭タブ「<strong>名盤MIX・仕上がり (11)</strong>」からワンクリックで呼び出せます（コントローラーの十字キー↓や右スティックでも歌唱中に即切替可能）。</p>
+<table>
+<thead><tr><th>番号・ボタン表記</th><th>収録プリセット名</th><th>具体的な音響レシピと用途</th></tr></thead>
+<tbody>
+<tr><td><strong>MIX 01（01 疾走ロック）</strong></td><td>疾走ロック・一本芯ストレート</td><td>118Hzローカット・こもり整理 -4.6dB・ヌケ感 +4.8dB・圧縮 48%・短めプレート残響 13%。歪みギターの壁の中でもダブラーに頼らず一本芯の地声で最前列を貫くロックボーカルMIX。</td></tr>
+<tr><td><strong>MIX 02（02 近接弾き語り）</strong></td><td>超近接アコギ弾き語り・生ライブ感</td><td>アコギの220Hz胴鳴りとぶつからない声ポケットを整理し、圧縮30%・極薄ルーム残響12%で目の前30cmで歌っているような生々しい息遣いと抑揚を残す弾き語りMIX。</td></tr>
+<tr><td><strong>MIX 03（03 透明バラード）</strong></td><td>透明クリスタル・ブレスバラード</td><td>消え入りそうな吐息やピアニッシモを上向きコンプで掬い上げ、空気エアーとホール残響28%（歌唱中ダッキング付）で語尾から美しい余韻が広がる透明バラードMIX。</td></tr>
+<tr><td><strong>MIX 04（04 優しさ歌枠）</strong></td><td>メロウ・ウォーム歌枠（刺さりゼロ）</td><td>3〜4kHzの耳に刺さる硬さとサ行を動的レゾナンス抑制で丸く包み込み、中低域のベルベット倍音で長時間聴いても聴き疲れしない包容力のある歌枠MIX。</td></tr>
+<tr><td><strong>MIX 05（05 夏空＋ハモリ）</strong></td><td>夏空ハイトーン＆透明3度ハモリ重唱</td><td>サビのハイトーンが爽快に抜ける開放感に加え、うなりのない<strong>透明な上3度ハモリ（自動追従 24%）</strong>とホール残響20%がワンクリックで同時点灯するアンセムMIX。</td></tr>
+</tbody>
+</table>
+
+<img src="assets/preset-palette-v6.1.0.png" width="1582" height="892" alt="VocalGzzio v6.1.0 プリセット・パレット（名盤MIX 5選＋目的別仕上がり6種＋7項目レシピメーター表示）">
+
+<div id="demoVideo" style="margin:1.5rem 0;">
+  <video controls preload="metadata" poster="assets/vivid-overview-v6.1.0.png" style="width:100%;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,0.35);background:#07090e;">
+    <source src="demo-v6.0.0.mp4" type="video/mp4">お使いのブラウザは動画再生に対応していません。
+  </video>
+  <p style="font-size:0.9rem;opacity:0.85;margin-top:0.5rem;">実演デモ動画（素のマイク原音 ➔ 抜け感＆ハモリ適用後の聴き比べ ／ PS・Switch・Xboxコントローラー歌唱操作 ／ 日本の四季パノラマUI）</p>
+</div>
+
+<img src="assets/four-seasons-v6.1.0.png" width="1600" height="1000" alt="VocalGzzio v6.1.0 日本の四季パノラマUI 4選（歌唱中のGPU負荷0%・MIXレシピ＆曲キー直結ピル搭載）">
+<img src="assets/vivid-detail-v6.1.0.png" width="1582" height="892" alt="VocalGzzio v6.1.0 詳細調整コンソール画面">
 <img src="interface-compatibility-4.8.0.png" width="1600" height="1230" alt="VocalGzzio 対応オーディオインターフェース・配信機材 完全一覧表（60ブランド・160機種以上対応）">
-<div class="grid"><section class="card"><h3>01. アプリ別カラオケ取込 ＆ 1クリック音ズレ計測</h3><p>仮想ケーブル不要で Chrome / YouTube カラオケ等の音だけを直接取り込み、ボーカル除去・キー変更±6・声ポケット調整を適用できます（二重再生によるフランジングも自動防止）。「自動計測」で往復遅延を実測し、声と伴奏のズレ（±300ms）も1クリックで揃えられます。</p></section><section class="card"><h3>02. 伴奏コード追従ハモリ ＆ SNS動画書き出し</h3><p>伴奏のリアルタイム和音（[C][Fm][E7]等）を追尾し、J-POP特有の借用和音や転調でもハモリが濁りません。歌った直後に X / YouTube（16:9）や Shorts / TikTok（9:16・加工前後比較可）用の -14 LUFS 調整済 .mp4 動画を直接保存できます。</p></section><section class="card"><h3>03. 省電力設計・小型ミニバー ＆ 160機種対応</h3><p>単一FFTハーモナイザと最小化時GPU休止で負荷を40〜70%削減。520×115pxの「配信ミニバー」や裏画面ホットキー、目に優しい19種類のテーマ切替、AG03 / Scarlett から USBマイク・Quest 3・cluster まで幅広く対応しています。</p></section></div>
+
+<div class="grid">
+  <section class="card"><h3>01. アプリ別カラオケ取込 ＆ 1クリック音ズレ計測</h3><p>仮想ケーブル不要で Chrome / YouTube カラオケ等の音だけを直接取り込み、ボーカル除去・キー変更±6・声ポケット調整を適用できます（二重再生によるフランジングも自動防止）。「自動計測」で往復遅延を実測し、声と伴奏のズレ（±300ms）も1クリックで揃えられます。</p></section>
+  <section class="card"><h3>02. 伴奏コード追従ハモリ ＆ SNS動画書き出し</h3><p>伴奏のリアルタイム和音（[C][Fm][E7]等）を追尾し、J-POP特有の借用和音や転調でもハモリが濁りません。歌った直後に X / YouTube（16:9）や Shorts / TikTok（9:16・加工前後比較可）用の -14 LUFS 調整済 .mp4 動画を直接保存できます。</p></section>
+  <section class="card"><h3>03. 省電力設計・小型ミニバー ＆ 160機種対応</h3><p>単一FFTハーモナイザと最小化時GPU休止で負荷を40〜70%削減。520×115pxの「配信ミニバー」や裏画面ホットキー、目に優しい多彩なテーマ切替、AG03 / Scarlett から USBマイク・Quest 3・cluster まで幅広く対応しています。</p></section>
+</div>
+
 <h2>無料体験版（0円）と製品版（2,500円・買い切り）の違い</h2>
 <table><thead><tr><th>機能・項目</th><th>無料体験版（0円）</th><th>製品版（2,500円・税込買い切り）</th></tr></thead><tbody>
-<tr><td>Smart Sleepエンジン・配信ミニバー・音ズレ補正・全19テーマ</td><td>○ すべて同じ</td><td><strong>◎ すべて制限なし</strong></td></tr>
+<tr><td>名盤MIX 5選・全83種プリセット・コントローラー操作・四季パノラマUI</td><td>○ すべて同じ</td><td><strong>◎ すべて制限なし</strong></td></tr>
 <tr><td>伴奏ボーカル除去・キー変更・完パケ録音・サビ演出・8枠SE</td><td>○ お試し可能</td><td><strong>◎ すべて制限なし</strong></td></tr>
 <tr><td>連続使用時の音量制限</td><td>60秒ごとに0.6秒だけ音量が低下</td><td><strong>◎ 音量低下なし（本番配信・録音にそのまま使用可能）</strong></td></tr>
 <tr><td>設定・ノイズ学習・お気に入りテーマの自動保存＆読込</td><td>×（終了すると初期状態へリセット）</td><td><strong>◎ 完全対応（毎回起動0秒でいつもの声で歌える）＋A/B比較対応</strong></td></tr>
-<tr><td>商用利用・収益化配信・動画投稿・OS対応</td><td>相性確認用（公開・配信利用不可）</td><td><strong>◎ 商用・収益化・スパチャ歌枠・案件配信すべて自由（クレジット・報告不要）／Win ＆ Mac Universal ともに最新 v6.0.0 同梱（3台まで・無償アップデート対象）</strong></td></tr>
+<tr><td>商用利用・収益化配信・動画投稿・OS対応</td><td>相性確認用（公開・配信利用不可）</td><td><strong>◎ 商用・収益化・スパチャ歌枠・案件配信すべて自由（クレジット・報告不要）／Win ＆ Mac Universal ともに最新 v6.1.0 同梱（3台まで・無償アップデート対象）</strong></td></tr>
 </tbody></table>
+
 <aside class="note" style="margin:1.1rem 0 1.6rem; border-left-color:#c86d44;">
-  <strong>無料体験版（0円）をお試し中の方へ — 製品版（2,500円）へのスムーズな引き継ぎ方法</strong><br>
-  無料体験版でマイクやオーディオIF・OBSとの相性をご確認いただいたあと、製品版へ移行する際は<strong>体験版のアンインストールは不要</strong>です。BOOTHで製品版（2,500円・買い切り）をダウンロードし、インストーラーを実行（またはVST3ファイルを上書き）するだけで、60秒ごとの音量制限が解除され、以降のマイク設定・ノイズ学習・音ズレ補正値・セトリ32曲がすべて自動保存されるようになります（開発の経緯や技術解説は <a href="https://note.com/gzzio">note (@gzzio) の開発記録</a> でも公開しています）。
+  <strong>無料体験版（0円）から製品版（2,500円）へのスムーズな引き継ぎ方法</strong><br>
+  無料体験版でマイクやオーディオIF・OBSとの相性をご確認いただいたあと、製品版へ移行する際は<strong>体験版のアンインストールは不要</strong>です。BOOTHで製品版（2,500円・買い切り）をダウンロードし、インストーラーを実行（またはVST3/AUファイルを上書き）するだけで、60秒ごとの音量制限が解除され、以降のマイク設定・ノイズ学習・音ズレ補正値・セトリ32曲がすべて自動保存されるようになります（開発の経緯やMIX解説は <a href="https://note.com/gzzio/n/nb6b571513632">note (@gzzio) の開発記事</a> でも公開しています）。
 </aside>
-<h2>よくあるご質問（Q&amp;A）— 歌枠配信者・活動者の方からよくいただく相談</h2>
+
+<h2>よくあるご質問（Q&amp;A）</h2>
 <table><thead><tr><th>ご質問</th><th>回答</th></tr></thead><tbody>
-<tr><td><strong>Q1. DAW（音楽制作ソフト）がなくてもOBSだけで歌枠配信できますか？</strong></td><td><strong>はい、DAW不要です。</strong> OBSのマイク音声フィルタから「VST 2.x/3.x プラグイン（VocalGzzio）」を直接読み込むだけで仮想ケーブル不要・低遅延で直結できます。また単体起動アプリ（VocalGzzio.exe）の内蔵BGMやSEも丸ごと送りたい場合は、オーディオIF内蔵ループバックや外部仮想ケーブル（VB-CABLE / Yamaha SYNCROOM Driver 等）で連携できます。</td></tr>
+<tr><td><strong>Q1. DAW（音楽制作ソフト）がなくてもOBSだけで歌枠配信できますか？</strong></td><td><strong>はい、DAW不要です。</strong> OBSのマイク音声フィルタから「VST 2.x/3.x プラグイン（VocalGzzio）」を直接読み込むだけで仮想ケーブル不要・低遅延で直結できます。また単体起動アプリ（VocalGzzio.exe / VocalGzzio.app）の内蔵BGMやSEも丸ごと送りたい場合は、オーディオIF内蔵ループバックや外部仮想ケーブル（VB-CABLE / Yamaha SYNCROOM Driver 等）で連携できます。</td></tr>
 <tr><td><strong>Q2. YAMAHA AG03 / AG06 や USBマイクでも使えますか？</strong></td><td><strong>はい、すべて対応しています。</strong> AG03MK2 / Scarlett / UR22C / MOTU M2 等はもちろん、AT2020USB-X / MV7+ / Yeti / QuadCast 等のUSBマイクでもそのまま使えます。AG03等の本体LOOPBACK切り忘れによるハウリングを自動遮断する安全ガードも内蔵しています。</td></tr>
-<tr><td><strong>Q3. OBSやYouTubeカラオケと声のタイミングがズレるときは？</strong></td><td><strong>v5.5.0の「音ズレ補正（±300ms）」で解決できます。</strong> 「BGM・録音」内のスライダーまたは自動計測で、歌声または内蔵BGMを1ms単位で揃えることができます。</td></tr>
-<tr><td><strong>Q4. 配信中にOBSや歌詞画面を触りながら咳ミュートやMC切替はできますか？</strong></td><td><strong>はい、可能です。</strong> 「ミニバー」で画面の隅に小さく常駐させるか、裏画面ホットキー（<code>Ctrl+Shift+M</code> 咳ミュート／<code>F9</code> 長押し咳ミュート／<code>Ctrl+Shift+T</code> 歌枠⇄MC切替）で裏画面のまま操作できます（全角かな入力中でも誤動作しません）。</td></tr>
+<tr><td><strong>Q3. OBSやYouTubeカラオケと声のタイミングがズレるときは？</strong></td><td><strong>「音ズレ補正（±300ms）」で解決できます。</strong> 「BGM・録音」内のスライダーまたは自動計測で、歌声または内蔵BGMを1ms単位で揃えることができます。</td></tr>
+<tr><td><strong>Q4. 配信中にOBSや歌詞画面を触りながら咳ミュートやMIX切替はできますか？</strong></td><td><strong>はい、可能です。</strong> 手元のワイヤレスコントローラー（□ミュート・十字↓MIX切替・R2ワウ等）、「ミニバー」常駐、または裏画面ホットキー（<code>Ctrl+Shift+M</code> 咳ミュート／<code>F9</code> 長押し咳ミュート／<code>Ctrl+Shift+T</code> 歌枠⇄MC切替）で裏画面のまま操作できます。</td></tr>
 </tbody></table>
+
 <div class="actions"><a class="button" href="https://gzzio.booth.pm/items/8764003">BOOTHで無料体験版（0円）・製品版（2,500円）を入手する</a></div>
+
 <h2>主要60ブランド・160機種以上のインターフェース＆購入目安</h2>
-<table><thead><tr><th>用途・予算帯</th><th>おすすめ代表機種</th><th>VocalGzzio v6.0.0 自動対応機能</th></tr></thead><tbody>
+<table><thead><tr><th>用途・予算帯</th><th>おすすめ代表機種</th><th>VocalGzzio v6.1.0 自動対応機能</th></tr></thead><tbody>
 <tr><td>1万円前後・USBマイク単体で手軽に</td><td>AT2020USB-XP / HyperX QuadCast / Blue Yeti / Shure MV7+ / Behringer UMC22 / M-Audio Solo / FIFINE SC3</td><td>OBS VST3直接読込または「全アプリ共存・共有モード」1クリックで他アプリの音を止めずに動作</td></tr>
 <tr><td>歌枠・雑談配信（1.5〜3万円台）</td><td>YAMAHA AG03MK2・AG06MK2 / audio-technica AT-UMX3 / Steinberg IXO12・UR22C / Elgato Wave XLR</td><td>本体LOOPBACKスイッチ切り忘れ時のハウリング発振を0.35秒で自動検知し、耳への返しだけを安全ミュート</td></tr>
 <tr><td>歌ってみた宅録・DTM（2〜5万円台）</td><td>Focusrite Scarlett Solo・2i2 (Gen4) / MOTU M2・M4 / SSL 2 MKII / UA Volt 2 / Roland Rubix24・44 / Audient iD4・iD14</td><td>Scarlett Soloの右ch（IN 2）マイクやRubix44等の4ch入力を自動追尾し、MOTUのIN 3-4ループバックを自動除外して中央L+Rへ配置</td></tr>
 <tr><td>32-bit Float・ハイエンド機</td><td>ZOOM UAC-232・UAC-432 / Steinberg URX22C・44C / RME Babyface Pro FS・Fireface / Apogee / Antelope / Neumann MT 48</td><td>0dBFS（|x|&gt;1.0）超えの32bit Float入力を歪みなく自動パッド正規化。最大192kHzから48kHz配信バスへ高速リサンプリング</td></tr>
 <tr><td>VRメタバース・FPSゲーム通話</td><td>Meta Quest 3・3S・2・Pro / Valve Index / VIVE / PICO 4 / Roland BRIDGE CAST / Sound Blaster GC7 / SteelSeries GameDAC</td><td>「cluster・通話 音消え一発修復」でWindows通信ダッキングや排他ロックを自動解除し、ワールド音とVCを両立</td></tr>
 </tbody></table>
-<h2>配布と対応環境</h2><p>Windows 10 / 11の64ビット版で、VST3プラグインおよび単体起動アプリ（追加VC++ランタイム不要のクリーン構成）を利用できます。なお、Windows 11 の最新カーネル保護・署名審査への適合と既定スピーカー書き換わり防止（安全性最優先）に万全を期すため、独自仮想ドライバの同梱は見送り、ドライバ不要の「アプリ別カラオケ音声取込」を新搭載したほか、OBS 標準 VST3 プラグイン直接読込・オーディオIF内蔵ループバック・外部仮想ケーブル（VB-CABLE / Yamaha SYNCROOM Driver 等）による低遅延連携をご案内しております（旧版から v6.0.0 へ上書き更新されても、保存済みの設定・ノイズ学習・セトリはすべてそのまま引き継がれます）。Mac版はmacOS 11以降、Appleシリコン／Intel両対応 Universal v6.0.0 で、VST3・AU・単体起動アプリとインストーラー（およびワイヤレスコントローラーネイティブ操作）を同梱しています（※アプリ別カラオケ取込・裏画面ホットキー・SNS用.mp4直接書き出しはWindows 10/11版先行機能となります。<a href="mac-install.html">Mac版の導入・初回起動時のセキュリティ確認手順はこちら</a>）。</p><p>製品版（通常2,500円／BF特価1,780円買い切り・Win/Mac同梱）はBOOTHから取得できます（購入済みの方は購入履歴から追加料金なしでWindows版・Mac版ともに最新版v6.0.0をダウンロード可能）。まずは0円の無料体験版で、ご自身の声とコントローラーでの変化をお確かめください。</p>
-</main><footer>© G’zzio · <a href="../../">トップページ</a> · <a href="manual.html">説明書・対応機種一覧</a> · <a href="updates-6.0.0.md">6.0.0変更点</a> · <a href="updates-5.9.0.md">5.9.0変更点</a> · <a href="updates-5.5.0.md">5.5詳細</a> · <a href="https://note.com/gzzio/n/nb6b571513632">開発note</a> · <a href="en.html">English Guide</a> · <a href="https://gzzio.booth.pm/items/8764003">BOOTH</a></footer></body></html>
+
+<h2>配布と対応環境</h2>
+<p>Windows 10 / 11の64ビット版で、VST3プラグインおよび単体起動アプリ（追加VC++ランタイム不要のクリーン構成）を利用できます。ドライバ不要の「アプリ別カラオケ音声取込」に加え、OBS 標準 VST3 プラグイン直接読込・オーディオIF内蔵ループバック・外部仮想ケーブル（VB-CABLE / Yamaha SYNCROOM Driver 等）による低遅延連携に対応しています（旧版から v6.1.0 へ上書き更新されても、保存済みの設定・ノイズ学習・セトリはすべてそのまま引き継がれます）。Mac版はmacOS 11以降、Appleシリコン／Intel両対応 Universal v6.1.0 で、VST3・AU・単体起動アプリとインストーラー（およびワイヤレスコントローラーネイティブ操作・名盤MIX 5選）を同梱しています（<a href="mac-install.html">Mac版の導入・初回起動時のセキュリティ確認手順はこちら</a>）。</p>
+<p>製品版（2,500円・税込買い切り・Win/Mac同梱）および無料体験版（0円）はBOOTHから取得できます（購入済みの方は購入履歴から追加料金なしでWindows版・Mac版ともに最新版v6.1.0をダウンロード可能）。まずは0円の無料体験版で、名盤MIX 5選とコントローラー生演奏をお確かめください。</p>
+</main>
+<footer>© G’zzio · <a href="../../">トップページ</a> · <a href="manual.html">説明書・対応機種一覧</a> · <a href="updates-6.1.0.md">6.1.0変更点</a> · <a href="updates-6.0.0.md">6.0.0変更点</a> · <a href="updates-5.9.0.md">5.9.0変更点</a> · <a href="https://note.com/gzzio/n/nb6b571513632">開発note</a> · <a href="en.html">English Guide</a> · <a href="https://gzzio.booth.pm/items/8764003">BOOTH</a></footer>
+</body>
+</html>

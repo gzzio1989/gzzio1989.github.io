@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gzzio1989.github.io/sitemap.xml

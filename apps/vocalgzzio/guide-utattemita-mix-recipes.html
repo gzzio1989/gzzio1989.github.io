@@ -9,9 +9,9 @@
 <meta property="og:title" content="歌ってみた・SYNCROOM合奏・OBS歌枠 ボーカルMIXの黄金レシピ6選（具体的なEQ・コンプ・残響数値つき）">
 <meta property="og:description" content="疾走ロック・近接弾き語り・透明バラード・優しさ歌枠・夏空3度ハモリ・SYNCROOM 0.0ms合奏の音響設計値と1クリック再現方法を詳しく解説。">
 <meta property="og:url" content="https://gzzio1989.github.io/apps/vocalgzzio/guide-utattemita-mix-recipes.html">
-<meta property="og:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.4.0.png?v=v640">
+<meta property="og:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.5.0.png?v=v650">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.4.0.png?v=v640">
+<meta name="twitter:image" content="https://gzzio1989.github.io/apps/vocalgzzio/assets/vivid-overview-v6.5.0.png?v=v650">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,12 +21,12 @@
 
 <p class="lead">「録音した自分の声がカラオケ音源から浮いてしまう」「SYNCROOMでバンド合奏すると声が埋もれる・プラグイン遅延でリズムがズレる」「曲間トークでエコーを切り忘れる」——そんな宅録・合奏配信・歌枠の悩みは、<strong>曲調と現場に合わせた6つの基本レシピ</strong>を押さえるだけで劇的に解決します。</p>
 
-<aside class="note" style="border-left-color:#a78bfa;">
-  <strong>このページの6レシピはすべて VocalGzzio v6.4.0（無料体験版 0円・Windows / Mac対応）に標準収録されています</strong><br>
-  数値を見ながらお手持ちのDAWで試すことも、VocalGzzio メイン画面のクイックMIXピル・<code>[ SYNCROOM 0.0ms 合奏 ]</code> <code>[ 防御: ハウリング＆音漏れ ]</code> カプセル（または手元のコントローラー十字キー↓）を1クリックしてそのまま歌うこともできます。
+<aside class="note" style="border-left-color:#38bdf8;">
+  <strong>このページの6レシピはすべて VocalGzzio v6.5.0（無料体験版 0円・Windows / Mac対応）に標準収録されています</strong><br>
+  数値を見ながらお手持ちのDAWで試すことも、VocalGzzio メイン画面のクイックMIXピル・<code>[ SYNCROOM 0.0ms 合奏 ]</code> <code>[ 夜・小声フルボイス ]</code> カプセル（または手元のコントローラー十字キー↓）を1クリックしてそのまま歌うこともできます。
 </aside>
 
-<img src="assets/vivid-overview-v6.4.0.png" width="1582" height="892" alt="VocalGzzio v6.4.0 Obsidian Acoustic Console 歌声ライブ音響ステージとSYNCROOM 0.0msハウリング防御・名盤MIX 6選">
+<img src="assets/vivid-overview-v6.5.0.png" width="1582" height="892" alt="VocalGzzio v6.5.0 Obsidian Acoustic Console 歌声ライブ音響ステージとSYNCROOM 0.0ms 夜・小声フルボイス・名盤MIX 6選">
 
 <h2>レシピ 01：疾走ロック・一本芯ストレート（歪みギターの壁を貫く王道ロックMIX）</h2>
 <ul>
@@ -67,12 +67,13 @@
   <li><strong>バンド貫通ポケットEQ（<code>115 Hz</code> HPF ＋ <code>2.85 kHz</code> <code>+2.4 dB</code>）</strong>：ベース・バスドラムとぶつかる115Hz以下とヘッドホン音漏れ低域を整理し、歪みギターの壁を無理なく抜ける <code>2.85 kHz</code> に声の専用ポケットを作ります。</li>
   <li><strong>ノイズ凍結Aメロ自動浮上 ＆ サビ <code>-1.0 dBTP</code> 不割シーリング ＆ 曲間MC自動ドライ</strong>：<code>-46 dBFS</code> 未満の環境ノイズ・音漏れは一切増幅せずに静かなAメロだけを最大 <code>+3.4 dB</code> 持ち上げ、サビの絶叫は4倍Hermite True-Peak推定による先読み0サンプルの <code>-1.0 dBTP</code> シーリングで絶対音割れを防止。さらに歌い終えてメンバーと雑談MCに入った瞬間、自動でリバーブ送信量を <code>-18 dB</code> 減衰させます。</li>
   <li><strong>0.0ms ハウリング瞬間遮断 ＆ イヤモニ・クリック音漏れ抑制 ＆ 合奏超タイト残響（v6.4.0 強化）</strong>：モニター設定ミス等による「キーン」発振を18msで <code>-18 dB</code> ピンポイント遮断し、無声区間のメトロノーム音漏れパルスを歌い出し頭欠けゼロで <code>-13 dB</code> 減衰。さらに <code>[ 相手送り: 合奏超タイト ]</code> を選べばDAW不要で合奏相手がテンポを取りやすいタイト残響へ自動制御します。</li>
+  <li><strong>0.0ms 夜・小声フルボイス倍音復元（v6.5.0 新搭載）</strong>：夜間マンション等で小声（<code>-34〜-24 dBFS</code>）しか出せない場合は <code>[ 夜・小声フルボイス ]</code> へ切替。部屋のエアコン・PCファン音（サー音）は <code>0.00 dB</code> に完全凍結したまま、有声母音のみで非対称声帯閉鎖シェイパーが偶数・奇数次倍音（2次・3次倍音＝地声の芯）を再合成し、5cm近接ボワつきを整理しながらバンドに負けないフルボイス音圧へ引き上げます。</li>
 </ul>
 
 <div class="actions">
   <a class="button" href="https://gzzio.booth.pm/items/8764003">BOOTHで無料体験版（0円）・製品版（2,500円）を入手</a>
-  <a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.4.0/VocalGzzio_v6.4.0_Windows_Trial.zip">Windows 無料体験版 ZIP (v6.4.0)</a>
-  <a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.4.0/VocalGzzio_v6.4.0_Mac_Trial.zip">Mac 無料体験版 ZIP (v6.4.0)</a>
+  <a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.5.0/VocalGzzio_v6.5.0_Windows_Trial.zip">Windows 無料体験版 ZIP (v6.5.0)</a>
+  <a class="button secondary" href="https://github.com/gzzio1989/VocalGzzio/releases/download/v6.5.0/VocalGzzio_v6.5.0_Mac_Trial.zip">Mac 無料体験版 ZIP (v6.5.0)</a>
   <a class="button secondary" href="index.html">VocalGzzio 特設ページへ戻る</a>
 </div>
 </main>
